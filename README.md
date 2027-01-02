@@ -6,20 +6,21 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **10** | 0 | 10 | 0 | `2027-01-02` |
+| **11** | 0 | 11 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (4)
+### DSA (5)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [3 Sum](./DSA/General/3-sum) | [CPP](./DSA/General/3-sum/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-02` |
 | 0002 | [4 Sum](./DSA/General/4-sum) | [CPP](./DSA/General/4-sum/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-02` |
-| 0003 | [Next Permutation](./DSA/Recursion/next-permutation) | [CPP](./DSA/Recursion/next-permutation/solution.cpp) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
-| 0004 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
+| 0003 | [Majority Element-I](./DSA/General/majority-element-i) | [CPP](./DSA/General/majority-element-i/solution.cpp) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0004 | [Next Permutation](./DSA/Recursion/next-permutation) | [CPP](./DSA/Recursion/next-permutation/solution.cpp) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
+| 0005 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
 
 ### 0009-palindrome-number (1)
 
@@ -62,15 +63,3 @@
 <p align="center">
   Crafted with ❤️ for Problem Solvers by <a href="https://github.com/Arora-Sir">Mohit Arora</a> &nbsp;|&nbsp; Practice on <a href="https://takeuforward.org/pricing?affiliate=arorasir">TakeUForward (TUF+)</a> &nbsp;|&nbsp; ⭐ <a href="https://github.com/Arora-Sir/TUFHub">Star TUFHub on GitHub</a>
 </p>
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1796-second-largest-digit-in-a-string](https://github.com/pradeep1330/My-DSA-Journey/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
-## String
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1796-second-largest-digit-in-a-string](https://github.com/pradeep1330/My-DSA-Journey/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
-<!---LeetCode Topics End-->
